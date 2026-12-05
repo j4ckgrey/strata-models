@@ -1,0 +1,17 @@
+Gemma 4 model files redistributed by j4ckgrey/strata-models
+
+Gemma 4 is provided by Google LLC under the Apache License, Version 2.0
+(see LICENSE). Copyright 2026 Google LLC.
+Use of Gemma models is also described at https://ai.google.dev/gemma/terms
+and https://ai.google.dev/gemma/prohibited_use_policy.
+
+Sources (files are byte-identical copies, only split into <2 GiB parts):
+- Generic CPU/GPU and Google Tensor NPU builds:
+  https://huggingface.co/litert-community/gemma-4-E2B-it-litert-lm
+  https://huggingface.co/litert-community/gemma-4-E4B-it-litert-lm
+  (Google, Apache-2.0)
+- Qualcomm Snapdragon and Samsung Exynos NPU builds (text-only, AOT-compiled
+  from Google's LiteRT-LM release):
+  https://huggingface.co/mortenfc/gemma-4-litert-npu (Apache-2.0)
+
+No modifications were made to any model file. No warranty.
