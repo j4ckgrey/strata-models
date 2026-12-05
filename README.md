@@ -14,12 +14,9 @@ Licence: Apache-2.0 (Gemma 4) — see `LICENSE` and `NOTICE`. Sources are listed
 | Release | Backend | SoC (`Build.SOC_MODEL`) | Source |
 |---|---|---|---|
 | gemma-4-e2b-it-v1 | GPU / CPU | any | litert-community (Google) |
-| gemma-4-e4b-it-v1 | GPU / CPU | any | litert-community (Google) |
 | gemma-4-e2b-it-npu-sm8850-v1 | NPU | SM8850, SM8950 | mortenfc (text-only, QAIRT 2.52) |
 | gemma-4-e2b-it-npu-sm8750-v1 | NPU | SM8750 | mortenfc (text-only, QAIRT 2.52) |
 | gemma-4-e2b-it-npu-sm8650-v1 | NPU | SM8650 | mortenfc (text-only, QAIRT 2.52) |
-| gemma-4-e4b-it-npu-sm8850-v1 | NPU | SM8850 | mortenfc (text-only, QAIRT 2.50) |
-| gemma-4-e4b-it-npu-sm8750-v1 | NPU | SM8750 | mortenfc (text-only) |
 | gemma-4-e2b-it-npu-tensor-g5-v1 | NPU | Tensor G5 | litert-community (Google) |
 | gemma-4-e2b-it-npu-tensor-g6-v1 | NPU | Tensor G6 | litert-community (Google) |
 | gemma-4-e2b-it-npu-s5e9965-v1 | NPU | S5E9965 (Exynos 2600) | mortenfc (text-only) |
