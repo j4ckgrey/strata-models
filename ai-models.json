@@ -1,0 +1,286 @@
+[
+  {
+    "id": "gemma-4-e2b-it-gpu-v1",
+    "family": "gemma-4-E2B",
+    "backend": "gpu",
+    "soc": null,
+    "parts": [
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-v1/gemma-4-E2B-it.litertlm.part-00",
+        "sha256": "325b8cd93e159bcf66157ba5fba440cc25c27803715cf800b1ef741653602249",
+        "size": 1992294400
+      },
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-v1/gemma-4-E2B-it.litertlm.part-01",
+        "sha256": "ebc111025f678864973fdfabce09672721d76df6f7e8b6bb5804bf67610c994d",
+        "size": 595853312
+      }
+    ],
+    "sha256": "181938105e0eefd105961417e8da75903eacda102c4fce9ce90f50b97139a63c",
+    "size": 2588147712,
+    "licence": "Apache-2.0"
+  },
+  {
+    "id": "gemma-4-e2b-it-cpu-v1",
+    "family": "gemma-4-E2B",
+    "backend": "cpu",
+    "soc": null,
+    "parts": [
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-v1/gemma-4-E2B-it.litertlm.part-00",
+        "sha256": "325b8cd93e159bcf66157ba5fba440cc25c27803715cf800b1ef741653602249",
+        "size": 1992294400
+      },
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-v1/gemma-4-E2B-it.litertlm.part-01",
+        "sha256": "ebc111025f678864973fdfabce09672721d76df6f7e8b6bb5804bf67610c994d",
+        "size": 595853312
+      }
+    ],
+    "sha256": "181938105e0eefd105961417e8da75903eacda102c4fce9ce90f50b97139a63c",
+    "size": 2588147712,
+    "licence": "Apache-2.0"
+  },
+  {
+    "id": "gemma-4-e4b-it-gpu-v1",
+    "family": "gemma-4-E4B",
+    "backend": "gpu",
+    "soc": null,
+    "parts": [
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e4b-it-v1/gemma-4-E4B-it.litertlm.part-00",
+        "sha256": "90699871cc0c647b0c3d3ce69ed9524c8a550394d4c366a9cdd7282b6f9b9b8e",
+        "size": 1992294400
+      },
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e4b-it-v1/gemma-4-E4B-it.litertlm.part-01",
+        "sha256": "3e9ca12d984baa90836b8a34f32e94f506f81ae862d175f68d3aac9048d23b85",
+        "size": 1667235840
+      }
+    ],
+    "sha256": "0b2a8980ce155fd97673d8e820b4d29d9c7d99b8fa6806f425d969b145bd52e0",
+    "size": 3659530240,
+    "licence": "Apache-2.0"
+  },
+  {
+    "id": "gemma-4-e4b-it-cpu-v1",
+    "family": "gemma-4-E4B",
+    "backend": "cpu",
+    "soc": null,
+    "parts": [
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e4b-it-v1/gemma-4-E4B-it.litertlm.part-00",
+        "sha256": "90699871cc0c647b0c3d3ce69ed9524c8a550394d4c366a9cdd7282b6f9b9b8e",
+        "size": 1992294400
+      },
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e4b-it-v1/gemma-4-E4B-it.litertlm.part-01",
+        "sha256": "3e9ca12d984baa90836b8a34f32e94f506f81ae862d175f68d3aac9048d23b85",
+        "size": 1667235840
+      }
+    ],
+    "sha256": "0b2a8980ce155fd97673d8e820b4d29d9c7d99b8fa6806f425d969b145bd52e0",
+    "size": 3659530240,
+    "licence": "Apache-2.0"
+  },
+  {
+    "id": "gemma-4-e2b-it-npu-sm8850-v1",
+    "family": "gemma-4-E2B",
+    "backend": "npu",
+    "soc": [
+      "SM8850",
+      "SM8950"
+    ],
+    "parts": [
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-npu-sm8850-v1/gemma-4-E2B-it_SM8850.litertlm.part-00",
+        "sha256": "eb656884eebff8bea4834bd3052e4a61357cf5c1fa09ac0506c7057abc8ed19c",
+        "size": 1992294400
+      },
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-npu-sm8850-v1/gemma-4-E2B-it_SM8850.litertlm.part-01",
+        "sha256": "22c3ba806646a7b829d9977d520f7db80bd25fda672cc0e072a4f7d7707cd353",
+        "size": 595266677
+      }
+    ],
+    "sha256": "22d0de537221a1aec16611f8eb478dd43a35d84f9623a7aeae650ad722444d43",
+    "size": 2587561077,
+    "licence": "Apache-2.0"
+  },
+  {
+    "id": "gemma-4-e2b-it-npu-sm8750-v1",
+    "family": "gemma-4-E2B",
+    "backend": "npu",
+    "soc": [
+      "SM8750"
+    ],
+    "parts": [
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-npu-sm8750-v1/gemma-4-E2B-it_SM8750.litertlm.part-00",
+        "sha256": "840ce202d560d0f9f105d1cca1696f64fb807b9fe35a2afe77f596be3bf05564",
+        "size": 1992294400
+      },
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-npu-sm8750-v1/gemma-4-E2B-it_SM8750.litertlm.part-01",
+        "sha256": "686056ee9dd27b5fb2169d2a89e9960bb251543f71104afe87b426d5a1f86466",
+        "size": 591252597
+      }
+    ],
+    "sha256": "f59e71cd8af5ead660ef61a9d55ebf33af9f56d82c8b6a69378c06f7ec9dc78a",
+    "size": 2583546997,
+    "licence": "Apache-2.0"
+  },
+  {
+    "id": "gemma-4-e2b-it-npu-sm8650-v1",
+    "family": "gemma-4-E2B",
+    "backend": "npu",
+    "soc": [
+      "SM8650"
+    ],
+    "parts": [
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-npu-sm8650-v1/gemma-4-E2B-it_SM8650.litertlm.part-00",
+        "sha256": "ff99835fc680e03582952dfce4e6937880f992ac39c2eb1b1e6e530c3e041d46",
+        "size": 1992294400
+      },
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-npu-sm8650-v1/gemma-4-E2B-it_SM8650.litertlm.part-01",
+        "sha256": "45154f2d8d11577c4a7702da1089b7b5ce572f8a645feafc2bcf296980444235",
+        "size": 590875765
+      }
+    ],
+    "sha256": "922cb3cee17291f21ea3dd6a7ab1f49a22d2caa130a415e930a12d4f7998a9ed",
+    "size": 2583170165,
+    "licence": "Apache-2.0"
+  },
+  {
+    "id": "gemma-4-e4b-it-npu-sm8850-v1",
+    "family": "gemma-4-E4B",
+    "backend": "npu",
+    "soc": [
+      "SM8850"
+    ],
+    "parts": [
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e4b-it-npu-sm8850-v1/gemma-4-E4B-it_SM8850_text_int4ple.litertlm.part-00",
+        "sha256": "4023e9d6624a4a104bce40a08be98629142b8b68e9664d8a0a2be03ae2ffbb82",
+        "size": 1992294400
+      },
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e4b-it-npu-sm8850-v1/gemma-4-E4B-it_SM8850_text_int4ple.litertlm.part-01",
+        "sha256": "2bd02c6f8d83b9eeceabd41baba81bc5d72f01655b68dc413ea305ff847e3f1d",
+        "size": 1992294400
+      },
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e4b-it-npu-sm8850-v1/gemma-4-E4B-it_SM8850_text_int4ple.litertlm.part-02",
+        "sha256": "eb6914ee82bfcfe510b9439c311558d265514f75e6334ee3a304e4d9116bf14a",
+        "size": 147706384
+      }
+    ],
+    "sha256": "e191b26185a01013c06bbede6341513926cacc7af40e9e792f67278b04ff38b6",
+    "size": 4132295184,
+    "licence": "Apache-2.0"
+  },
+  {
+    "id": "gemma-4-e4b-it-npu-sm8750-v1",
+    "family": "gemma-4-E4B",
+    "backend": "npu",
+    "soc": [
+      "SM8750"
+    ],
+    "parts": [
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e4b-it-npu-sm8750-v1/gemma-4-E4B-it_SM8750_text_int4ple.litertlm.part-00",
+        "sha256": "530e422ba39813eca0271169d40f5e53fc587c8d491d4f96e9e66880807bda34",
+        "size": 1992294400
+      },
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e4b-it-npu-sm8750-v1/gemma-4-E4B-it_SM8750_text_int4ple.litertlm.part-01",
+        "sha256": "889b5ed29e269d6a3a25a3defb23b7781896f769954107eb0817ea9ec6aed5bf",
+        "size": 1992294400
+      },
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e4b-it-npu-sm8750-v1/gemma-4-E4B-it_SM8750_text_int4ple.litertlm.part-02",
+        "sha256": "7f31fa26321c99c4bd9cdaf0857042b647ab69ebb8e0f69fbe545656ab2da7f3",
+        "size": 140857872
+      }
+    ],
+    "sha256": "36e199cc9909fdb6554a5cb1d7b484c0ea2df7f69c354aa4b09008cab5d4df9c",
+    "size": 4125446672,
+    "licence": "Apache-2.0"
+  },
+  {
+    "id": "gemma-4-e2b-it-npu-tensor-g5-v1",
+    "family": "gemma-4-E2B",
+    "backend": "npu",
+    "soc": [
+      "Tensor G5"
+    ],
+    "parts": [
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-npu-tensor-g5-v1/gemma-4-E2B-it_Google_Tensor_G5.litertlm.part-00",
+        "sha256": "30097cd81c029adfedde72099b3b2ce7248da1ddab6b31a40b0dd36a4e9ee2cf",
+        "size": 1992294400
+      },
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-npu-tensor-g5-v1/gemma-4-E2B-it_Google_Tensor_G5.litertlm.part-01",
+        "sha256": "7442290a9259ca720d94b8da9637aea66b2f55b1141318e0e3d5f80d9266684d",
+        "size": 1214005258
+      }
+    ],
+    "sha256": "72d056066f34362adcecf6b76995de67ad899f6f33dfe9079593c1acd2984191",
+    "size": 3206299658,
+    "licence": "Apache-2.0"
+  },
+  {
+    "id": "gemma-4-e2b-it-npu-tensor-g6-v1",
+    "family": "gemma-4-E2B",
+    "backend": "npu",
+    "soc": [
+      "Tensor G6"
+    ],
+    "parts": [
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-npu-tensor-g6-v1/gemma-4-E2B-it_Google_Tensor_G6.litertlm.part-00",
+        "sha256": "85568c7371a412a569ac596b4db0a642e78b6fc557f98c410e87912f9cd0d14c",
+        "size": 1992294400
+      },
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-npu-tensor-g6-v1/gemma-4-E2B-it_Google_Tensor_G6.litertlm.part-01",
+        "sha256": "c7e62903e8454e02350a2c8fa794233454bfdcb4ad7c49176997885278d2fa49",
+        "size": 1461665802
+      }
+    ],
+    "sha256": "d6cbe8d625f4965a8c32565f65ae774d19598d0d967a4c2101a7e04988daaf58",
+    "size": 3453960202,
+    "licence": "Apache-2.0"
+  },
+  {
+    "id": "gemma-4-e2b-it-npu-s5e9965-v1",
+    "family": "gemma-4-E2B",
+    "backend": "npu",
+    "soc": [
+      "S5E9965"
+    ],
+    "parts": [
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-npu-s5e9965-v1/gemma-4-E2B-it_E9965.litertlm.part-00",
+        "sha256": "40d7769f28c284ed12c58cc7b0cfc65efdcbfd1d11a9c2db85c560646019adbe",
+        "size": 1992294400
+      },
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-npu-s5e9965-v1/gemma-4-E2B-it_E9965.litertlm.part-01",
+        "sha256": "f79f04f21f5fa91f153da82740a5248fa0ae95c3acbd6bf1f1d345836cee1f48",
+        "size": 1992294400
+      },
+      {
+        "url": "https://github.com/j4ckgrey/strata-models/releases/download/gemma-4-e2b-it-npu-s5e9965-v1/gemma-4-E2B-it_E9965.litertlm.part-02",
+        "sha256": "4d023213b1507e66ab59b7f5fab3c7b3162be02a5bc3908901635af5d38a8554",
+        "size": 384519285
+      }
+    ],
+    "sha256": "29bc4a7717b925a4815849ee349d4ec3b146f2deb8f578a805b2e41494a987c7",
+    "size": 4369108085,
+    "licence": "Apache-2.0"
+  }
+]
